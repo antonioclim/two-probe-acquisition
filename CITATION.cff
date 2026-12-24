@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite this software by title, authors and version. Cite the UCI Wine dataset separately when reusing the observations. RIGHTS.md describes which licence applies to each component."
+type: software
+title: "Buying two probes under unknown dependence — Replication software and data"
+version: "1.0.0"
+doi: "10.5281/zenodo.25589091"
+repository-code: "https://github.com/antonioclim/two-probe-acquisition"
+url: "https://github.com/antonioclim/two-probe-acquisition/releases/tag/v1.0.0"
+authors:
+  - family-names: Toma
+    given-names: Andrei
+    affiliation: Bucharest University of Economic Studies
+  - family-names: Clim
+    given-names: Antonio
+    email: "antonio.clim@csie.ase.ro"
+    affiliation: Bucharest University of Economic Studies
+    orcid: "https://orcid.org/0000-0003-4745-0431"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: "Offline replication scripts, exact certificates, procurement examples, two-assay screens and allocation checks for two-probe acquisition under unknown dependence."
+keywords:
+  - robust optimisation
+  - information acquisition
+  - sensor selection
+  - relative regret
+  - unknown dependence

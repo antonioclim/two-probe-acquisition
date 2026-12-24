@@ -1,0 +1,157 @@
+{
+  "programmes": 112,
+  "generator_design_pairs": 94800,
+  "relabelled_cuts": 10,
+  "rejected": {
+    "0/budget": "input",
+    "1/radii/13/13/radius": "dual inequality",
+    "1/radii/13/13/dual/1": "dual slope",
+    "1/radii/13/13/dual/2": "dual inequality",
+    "1/radii/13/13/primal/0/1": "membership",
+    "1/radii/13/13/safe": "critical scale",
+    "2/policies/optimal/distribution/24": "lottery",
+    "2/dual/13": "dual",
+    "3/2/6": "cost/radius",
+    "2/policies/optimal/after_draw": "payoffs"
+  },
+  "decoder": [
+    {
+      "test": "separation",
+      "r": "5/4",
+      "signal": "21/20",
+      "H": [
+        "221/400",
+        "179/400"
+      ],
+      "readings_action_regret": {
+        "13": [
+          "19/20",
+          "0",
+          1,
+          "0"
+        ],
+        "23": [
+          "0",
+          "0",
+          1,
+          "0"
+        ]
+      }
+    },
+    {
+      "test": "separation",
+      "r": "5/4",
+      "signal": "-21/20",
+      "H": [
+        "179/400",
+        "221/400"
+      ],
+      "readings_action_regret": {
+        "13": [
+          "-19/20",
+          "0",
+          2,
+          "0"
+        ],
+        "23": [
+          "0",
+          "0",
+          1,
+          "21/200"
+        ]
+      }
+    },
+    {
+      "test": "threshold",
+      "r": "2",
+      "signal": "1",
+      "H": [
+        "11/20",
+        "9/20"
+      ],
+      "readings_action_regret": {
+        "13": [
+          "0",
+          "0",
+          1,
+          "0"
+        ],
+        "23": [
+          "0",
+          "0",
+          1,
+          "0"
+        ]
+      }
+    },
+    {
+      "test": "threshold",
+      "r": "2",
+      "signal": "-1",
+      "H": [
+        "9/20",
+        "11/20"
+      ],
+      "readings_action_regret": {
+        "13": [
+          "0",
+          "0",
+          1,
+          "1/10"
+        ],
+        "23": [
+          "0",
+          "0",
+          1,
+          "1/10"
+        ]
+      }
+    },
+    {
+      "test": "failure",
+      "r": "11/5",
+      "signal": "21/20",
+      "H": [
+        "221/400",
+        "179/400"
+      ],
+      "readings_action_regret": {
+        "13": [
+          "0",
+          "0",
+          1,
+          "0"
+        ],
+        "23": [
+          "0",
+          "0",
+          1,
+          "0"
+        ]
+      }
+    },
+    {
+      "test": "failure",
+      "r": "11/5",
+      "signal": "-21/20",
+      "H": [
+        "179/400",
+        "221/400"
+      ],
+      "readings_action_regret": {
+        "13": [
+          "0",
+          "0",
+          1,
+          "21/200"
+        ],
+        "23": [
+          "0",
+          "0",
+          1,
+          "21/200"
+        ]
+      }
+    }
+  ]
+}

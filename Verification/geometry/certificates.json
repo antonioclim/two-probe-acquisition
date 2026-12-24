@@ -1,0 +1,81 @@
+{
+  "result": {
+    "roots": 4544,
+    "leaves": 4814,
+    "splits": 270,
+    "depth": 5,
+    "counters": {
+      "4v5e": {
+        "cases": 24,
+        "triangles": {
+          "2": 24
+        },
+        "tight": 7,
+        "alternative": 24,
+        "alternativeTight": 0
+      },
+      "4v6e": {
+        "cases": 16,
+        "triangles": {
+          "4": 16
+        },
+        "tight": 5,
+        "alternative": 16,
+        "alternativeTight": 0
+      },
+      "5v7e": {
+        "cases": 1000,
+        "triangles": {
+          "2": 120,
+          "3": 560,
+          "4": 320
+        },
+        "tight": 45,
+        "alternative": 1015,
+        "alternativeTight": 45
+      },
+      "5v8e": {
+        "cases": 1200,
+        "triangles": {
+          "4": 240,
+          "5": 960
+        },
+        "tight": 81,
+        "alternative": 1253,
+        "alternativeTight": 81
+      },
+      "5v9e": {
+        "cases": 1280,
+        "triangles": {
+          "7": 1280
+        },
+        "tight": 84,
+        "alternative": 1384,
+        "alternativeTight": 84
+      },
+      "5v10e": {
+        "cases": 1024,
+        "triangles": {
+          "10": 1024
+        },
+        "tight": 36,
+        "alternative": 1122,
+        "alternativeTight": 36
+      }
+    }
+  },
+  "altered": {
+    "primary_empty": "negative margin",
+    "primary_negative": "multiplier domain",
+    "primary_duplicate": "multiplier domain",
+    "primary_decimal": "record type",
+    "primary_unknown": "unresolved row",
+    "primary_zeroDenominator": "multiplier domain",
+    "primary_underweighted": "negative margin",
+    "alternative_halfWeight": "negative margin",
+    "alternative_missingLeftBranch": "truncated tree",
+    "alternative_falseSplit": "negative margin",
+    "alternative_extraNode": "trailing tree",
+    "primary_caseDeleted": "missing or repeated case"
+  }
+}

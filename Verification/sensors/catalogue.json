@@ -1,0 +1,44 @@
+{
+  "synthetic": true,
+  "scale_factor": 3,
+  "tolerance": "1/10",
+  "utility_base": "1/2",
+  "utility_slope": "1/20",
+  "budget": 2,
+  "actions": [
+    "Continue the test cycle",
+    "Pause for inspection"
+  ],
+  "sensors": [
+    {
+      "id": 1,
+      "label": "Stator temperature",
+      "group": "A",
+      "cost": 1
+    },
+    {
+      "id": 2,
+      "label": "Bearing temperature",
+      "group": "A",
+      "cost": 1
+    },
+    {
+      "id": 3,
+      "label": "Radial vibration",
+      "group": "B",
+      "cost": 1
+    },
+    {
+      "id": 4,
+      "label": "Current draw",
+      "group": "B",
+      "cost": 1
+    },
+    {
+      "id": 5,
+      "label": "Speed variation",
+      "group": "B",
+      "cost": 1
+    }
+  ]
+}

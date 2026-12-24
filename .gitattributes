@@ -1,0 +1,2 @@
+# Keep the release inventory byte-for-byte identical on Windows and Unix.
+* -text

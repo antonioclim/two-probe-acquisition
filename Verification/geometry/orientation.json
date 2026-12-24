@@ -1,0 +1,62 @@
+{
+  "graph_4": {
+    "5": {
+      "graphs": 6,
+      "assignments": 192,
+      "admissible": 48,
+      "forced_parities": 288
+    },
+    "6": {
+      "graphs": 1,
+      "assignments": 64,
+      "admissible": 8,
+      "forced_parities": 96
+    }
+  },
+  "graph_5": {
+    "7": {
+      "graphs": 120,
+      "assignments": 15360,
+      "admissible": 2400,
+      "forced_parities": 19680,
+      "no_global_switch": 480
+    },
+    "8": {
+      "graphs": 45,
+      "assignments": 11520,
+      "admissible": 720,
+      "forced_parities": 10080
+    },
+    "9": {
+      "graphs": 10,
+      "assignments": 5120,
+      "admissible": 160,
+      "forced_parities": 3360
+    },
+    "10": {
+      "graphs": 1,
+      "assignments": 1024,
+      "admissible": 16,
+      "forced_parities": 480
+    }
+  },
+  "width": {
+    "cases": 46656,
+    "positive": 4064,
+    "positive_wrong_parity": 2048,
+    "coherent": 2016,
+    "unique_replacements": 6048
+  },
+  "boundary": {
+    "vertices_C": 20,
+    "vertices_D": [
+      10,
+      10,
+      10
+    ],
+    "signed_affine_inequalities": 726,
+    "A": "3/2",
+    "delta": "1/2",
+    "orientation_exists": false
+  }
+}

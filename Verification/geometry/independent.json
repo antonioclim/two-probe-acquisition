@@ -1,0 +1,54 @@
+{
+  "cases": 4544,
+  "example_with_this_margin": "5_0123456789-4561127857",
+  "graphs": 183,
+  "groups": {
+    "4v5e": {
+      "cases": 24,
+      "positive_multipliers": 241,
+      "zero_margins": 7
+    },
+    "4v6e": {
+      "cases": 16,
+      "positive_multipliers": 248,
+      "zero_margins": 5
+    },
+    "5v10e": {
+      "cases": 1024,
+      "positive_multipliers": 32443,
+      "zero_margins": 36
+    },
+    "5v7e": {
+      "cases": 1000,
+      "positive_multipliers": 14285,
+      "zero_margins": 45
+    },
+    "5v8e": {
+      "cases": 1200,
+      "positive_multipliers": 23195,
+      "zero_margins": 81
+    },
+    "5v9e": {
+      "cases": 1280,
+      "positive_multipliers": 32117,
+      "zero_margins": 84
+    }
+  },
+  "positive_multipliers": 102529,
+  "rejected": {
+    "boolean_index": "invalid integer",
+    "duplicate_key": "repeated certificate key",
+    "empty": "negative margin",
+    "extra_graph": "missing or unexpected case",
+    "float": "invalid integer",
+    "missing_graph": "missing or unexpected case",
+    "negative_index": "invalid row",
+    "negative_weight": "non-positive weight",
+    "oversized_integer": "invalid integer",
+    "repeated_row": "invalid row",
+    "weight_halved": "negative margin",
+    "zero_denominator": "non-positive weight"
+  },
+  "smallest_positive_unscaled_margin": "32021862533883300365330865199595083/1022856169271015495729088989314794000",
+  "zero_margins": 258
+}
